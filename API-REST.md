@@ -30,10 +30,10 @@ _Install [Docker](https://www.docker.com/) and [Docker Compose](https://docs.doc
 ### Configure Database, Environment Variables
 
 mount and run docker container: 
-/n`docker compose up`
+`docker compose up`
 
 create database:
-/n`symfony console doctrine:database:create`
+`symfony console doctrine:database:create`
 
 ### Use fixture data
 
