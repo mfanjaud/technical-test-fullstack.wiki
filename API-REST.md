@@ -30,9 +30,11 @@ _Install [Docker](https://www.docker.com/) and [Docker Compose](https://docs.doc
 ### Configure Database, Environment Variables
 
 mount and run docker container: 
+
 `docker compose up`
 
 create database:
+
 `symfony console doctrine:database:create`
 
 ### Use fixture data
@@ -50,8 +52,11 @@ create database:
 All Api request can be tested here [postman](https://marion-fanjaud.postman.co/workspace/My-Workspace~f11aea41-2c5e-44a1-8525-c6885e6aab52/collection/12467729-c4d6938c-3dd5-451d-bef3-9250d05b96f4?action=share&creator=12467729)
 
 To test you need to start by creating a user :
+
 `POST https://localhost:8000/api/users`
+
 Body Json example : 
+
 `/n
  {
     "username": "tesdgfdfedftPass8",
