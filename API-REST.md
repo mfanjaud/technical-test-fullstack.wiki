@@ -57,11 +57,10 @@ To test you need to start by creating a user :
 
 Body Json example : 
 
-`/n
- {
+`{
     "username": "tesdgfdfedftPass8",
     "email": "mariefrdfgeon14@test.fr",
     "password": "testPass",
     "confirmPassword": "tesPass2"
-}/n
+}
 `
