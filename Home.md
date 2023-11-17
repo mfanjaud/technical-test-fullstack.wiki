@@ -16,7 +16,7 @@ _Note: suppression is only allowed if their own the object except for the task (
 name : [symfony-api](https://github.com/mfanjaud/technical-test-fullstack/tree/master/symfony-api)
 framework : Symfony 6 
 
-### FRONT APP
+### [Front Application](https://github.com/mfanjaud/technical-test-fullstack/wiki/Front-Application)
 name : [angular-front-end](https://github.com/mfanjaud/technical-test-fullstack/tree/master/angular-front-end)
 framework: Angular 17.0.1
 
