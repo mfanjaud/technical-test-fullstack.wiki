@@ -16,7 +16,7 @@ _Note: suppression is only allowed if they own the object except for the task (p
 * Name : [symfony-api](https://github.com/mfanjaud/technical-test-fullstack/tree/master/symfony-api)
 * Framework : Symfony 6 
 * Time spent : 15h (including 2-3h on documentations)
-* Difficulties : unknow frameworks and language plus the lack of undisturbed continuous time kept me struggling a bit.
+* Difficulties : unknow frameworks and language plus the lack of undisturbed continuous time made me struggle a bit.
 
 ### [Front Application](https://github.com/mfanjaud/technical-test-fullstack/wiki/Front-Application)
 
