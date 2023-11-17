@@ -13,10 +13,15 @@ _Note: suppression is only allowed if they own the object except for the task (p
 
 ### [API REST](https://github.com/mfanjaud/technical-test-fullstack/wiki/API-REST)
 
-name : [symfony-api](https://github.com/mfanjaud/technical-test-fullstack/tree/master/symfony-api)
-framework : Symfony 6 
+* Name : [symfony-api](https://github.com/mfanjaud/technical-test-fullstack/tree/master/symfony-api)
+* Framework : Symfony 6 
+* Time spent : 15h (including 2-3h on documentations)
+* Difficulties : unknow frameworks and language plus the lack of undisturbed continuous time kept me struggling a bit.
 
 ### [Front Application](https://github.com/mfanjaud/technical-test-fullstack/wiki/Front-Application)
-name : [angular-front-end](https://github.com/mfanjaud/technical-test-fullstack/tree/master/angular-front-end)
-framework: Angular 17.0.1
+
+* Name : [angular-front-end](https://github.com/mfanjaud/technical-test-fullstack/tree/master/angular-front-end)
+* Framework: Angular 17.0.1
+* Time spent : 
+* Difficulties : remaining time on the scheduled I have assigned on the exercise. I prefered to spent more time on the API than on the front since I more experienced with this framework.
 
