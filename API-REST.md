@@ -50,6 +50,10 @@ create database:
 
 `symfony console doctrine:fixtures:load`
 
+### Generate the SSL keys (for token generation)
+
+`symfony console lexik:jwt:generate-keypair`
+
 ### Run Project
 
 `symfony server:start`
