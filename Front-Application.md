@@ -11,7 +11,7 @@ Stack
 
 Bundles
 
-## Homepage 
+## SPA 
 
 The homepage is accessible to all public and display a simple todo lists' grid.
 Lists are filtreable and sorteable on different criteria : name, description, creation date.
