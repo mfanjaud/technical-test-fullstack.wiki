@@ -7,7 +7,7 @@ A Angular 17 front application that use the [symfony-api](https://github.com/mfa
 ## Configuration
 
 Stack 
-- generated with Angular CLI 17
+- This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.0.1.
 
 Bundles
 
@@ -21,4 +21,20 @@ More functionalities are available after login/register, such as :
 - create your own list
 - add task to all lists (even if you don't own it) 
 - delete your lists and tasks 
+
+***
+
+## Get Started
+
+### Install Dependencies
+
+`npm install`
+
+### Run Project
+
+`npm start`
+
+***
+
+## Test
 
