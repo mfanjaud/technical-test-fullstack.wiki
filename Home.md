@@ -1,5 +1,8 @@
 # 📝 Todo Test Application
 
+<img src="https://github.com/mfanjaud/technical-test-fullstack/blob/feat/angular/angular-front-end/src/assets/images/mpp-logo.png" width="200"/>
+
+
 Users will find a grid of todo lists on a homepage, displayed according to their creation date (newest to oldest), it's also possible to filter and sort according to different criteria such as : name, description, creationDate, completed, etc. 
 
 Users are allowed to register to the app and then add their own todo lists and tasks. 
