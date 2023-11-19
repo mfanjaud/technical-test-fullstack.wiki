@@ -4,7 +4,7 @@ Users will find a grid of todo lists on a homepage, displayed according to their
 
 Users are allowed to register to the app and then add their own todo lists and tasks. 
 
-_Note: suppression is only allowed if they own the object except for the task (parent ownership is sufficient)._
+_Note: suppression is only allowed if they own the object except for the task (task list ownership is sufficient to delete tasks wthin)._
 
 
 ***
