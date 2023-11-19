@@ -13,7 +13,7 @@ Bundles
 
 ## SPA 
 
-The homepage is accessible to all public and display a simple todo lists' grid.
+The landing is accessible to all public and display a simple todo lists' grid.
 Lists are filtreable and sorteable on different criteria : name, description, creation date.
 Tasks are also filtreable and sorteable inside their list by : name, creation date, due date and completion state. 
 
