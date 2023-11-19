@@ -13,7 +13,7 @@ A Symfony 6 + API Platform / REST API service that is used by the [angular-front
 
 ## Configuration
 
-### Slack
+### Stack
 - Symfony 6
 - PhP 8
 
