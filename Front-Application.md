@@ -6,7 +6,7 @@ A Angular 17 front application that use the [symfony-api](https://github.com/mfa
 
 ## Configuration
 
-Slack 
+Stack 
 - generated with Angular CLI 17
 
 Bundles
