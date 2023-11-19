@@ -17,7 +17,7 @@ The homepage is accessible to all public and display a simple todo lists' grid.
 Lists are filtreable and sorteable on different criteria : name, description, creation date.
 Tasks are also filtreable and sorteable inside their list by : name, creation date, due date and completion state. 
 
-More functionalities are available after login/register, such as : 
+More functionalities are available after login, such as : 
 - create your own list
 - add task to all lists (even if you don't own it) 
 - delete your lists and tasks 
