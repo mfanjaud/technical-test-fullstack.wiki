@@ -25,6 +25,6 @@ _Note: suppression is only allowed if they own the object except for the task (t
 
 * Name : [angular-front-end](https://github.com/mfanjaud/technical-test-fullstack/tree/master/angular-front-end)
 * Framework: Angular 17.0.1
-* Time spent : 
-* Difficulties : remaining time on the schedule I’ve auto assigned on the exercise. I prefered to spent more time on the API than on the front since I more experienced with this framework.
+* Time spent : 10h
+* Difficulties : remaining time on the schedule I’ve auto assigned on the exercise. I have choose to spent more time on the API than on the front since I more experienced with this framework. Thus, some functionalities aren't implemented fully.
 
