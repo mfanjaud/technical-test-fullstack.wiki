@@ -28,7 +28,7 @@ A Symfony 6 + API Platform / REST API service that is used by the [angular-front
 ## Get Started
 
 _Prerequisites_
-_Install [Docker](https://www.docker.com/) and [Docker Compose](https://docs.docker.com/compose/install)._
+_Install Vendor, [Docker](https://www.docker.com/) and [Docker Compose](https://docs.docker.com/compose/install)._
 
 `symfony check:requirements`
 
