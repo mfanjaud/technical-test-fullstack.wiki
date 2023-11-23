@@ -2,6 +2,8 @@
 
 A Angular 17 front application that use the [symfony-api](https://github.com/mfanjaud/technical-test-fullstack/tree/master/symfony-api) API REST
 
+![](https://drive.google.com/file/d/1yTCGwD3rEb5REl6o_7MgmCSR96_s4LYC/view?usp=drive_link)
+
 ***
 
 ## Configuration
